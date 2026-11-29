@@ -1,36 +1,38 @@
 IMDb High Score Monitor Report
-Date: 2026-11-28
+Date: 2026-11-29
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 4981
-New: 0
+Total high-score movies: 4983
+New: 2
 Changed: 5
 Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,268,842
-9.2  The Godfather (1972)  [tt0068646]  votes=2,274,851
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,254,525
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,045
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,763
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,210,444
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,615,154
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,525,597
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,013,602
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,269,182
+9.2  The Godfather (1972)  [tt0068646]  votes=2,275,046
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,254,801
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,053
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,773
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,210,636
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,615,272
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,525,709
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,013,717
 9.0  Unpaarvayil (2025)  [tt15176374]  votes=10,064
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,255,346
-8.9  You Can See Everything (2026)  [tt45368240]  votes=53,059
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=41,328
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,255,578
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=41,391
 8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,578
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,319
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,397
-8.9  The Message (1976)  [tt0075143]  votes=12,266
-8.8  Inception (2010)  [tt1375666]  votes=2,893,493
-8.8  Fight Club (1999)  [tt0137523]  votes=2,687,522
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,556,097
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,323
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,400
+8.9  The Message (1976)  [tt0075143]  votes=12,267
+8.8  Inception (2010)  [tt1375666]  votes=2,893,787
+8.8  Fight Club (1999)  [tt0137523]  votes=2,687,792
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,556,289
+8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,486,170
 
 === Changes ===
-CHANGE  8.3 → 8.2 (-0.1)  Gondhal  [tt38651971]
-CHANGE  7.8 → 7.9 (+0.1)  The Song of Sparrows  [tt0997246]
-CHANGE  7.8 → 7.7 (-0.1)  My Hero Academia: Heroes Rising  [tt11107074]
-CHANGE  7.5 → 7.4 (-0.1)  Lone Survivor  [tt1091191]
-CHANGE  7.3 → 7.4 (+0.1)  The American Friend  [tt0075675]
+CHANGE  8.9 → 8.8 (-0.1)  You Can See Everything  [tt45368240]
+CHANGE  8.7 → 8.6 (-0.1)  Solo Leveling: ReAwakening  [tt33428606]
+CHANGE  7.9 → 7.8 (-0.1)  Oficina do Diabo  [tt28459771]
+CHANGE  7.4 → 7.5 (+0.1)  Lone Survivor  [tt1091191]
+CHANGE  7.6 → 7.5 (-0.1)  The Body  [tt1937149]
+NEW     8.8  O.M: Operation Mole (2026)  [tt34515768]
+NEW     7.1  Soul Food (1997)  [tt0120169]
