@@ -55010,5 +55010,49 @@
     "boxoffice": "$43,700,855",
     "runtime": "115 min",
     "cached_at": "2026-11-29T21:21:10.978830+00:00"
+  },
+  "tt0063794": {
+    "rated": "GP",
+    "genre": "Drama, Romance, War",
+    "director": "Sergey Bondarchuk",
+    "actors": "Lyudmila Saveleva, Vyacheslav Tikhonov, Sergey Bondarchuk",
+    "language": "Russian, German, French",
+    "country": "Soviet Union",
+    "boxoffice": "$148,503",
+    "runtime": "393 min",
+    "cached_at": "2026-12-01T03:56:47.446924+00:00"
+  },
+  "tt35410859": {
+    "rated": "N/A",
+    "genre": "Drama, Thriller",
+    "director": "Cristian Mungiu",
+    "actors": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
+    "language": "English, Romanian, Norwegian, Swedish",
+    "country": "Romania, France, Norway, Denmark, Finland, Sweden",
+    "boxoffice": "N/A",
+    "runtime": "146 min",
+    "cached_at": "2026-12-01T03:56:47.446924+00:00"
+  },
+  "tt27050858": {
+    "rated": "N/A",
+    "genre": "Crime, Drama, Mystery",
+    "director": "Abhishek Pathak",
+    "actors": "Ajay Devgn, Shriya Saran, Ishita Dutta",
+    "language": "Hindi",
+    "country": "India",
+    "boxoffice": "N/A",
+    "runtime": "170 min",
+    "cached_at": "2026-12-01T03:56:47.446924+00:00"
+  },
+  "tt0289968": {
+    "rated": "N/A",
+    "genre": "Adventure, Comedy, Drama",
+    "director": "Kartal Tibet",
+    "actors": "Münir Özkul, Adile Nasit, Sener Sen",
+    "language": "Turkish",
+    "country": "Turkey",
+    "boxoffice": "N/A",
+    "runtime": "88 min",
+    "cached_at": "2026-12-01T03:56:47.446924+00:00"
   }
 }
