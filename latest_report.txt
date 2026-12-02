@@ -1,47 +1,43 @@
 IMDb High Score Monitor Report
-Date: 2026-12-01
+Date: 2026-12-02
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 4987
-New: 4
-Changed: 12
+Total high-score movies: 4989
+New: 2
+Changed: 10
 Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,269,693
-9.2  The Godfather (1972)  [tt0068646]  votes=2,275,352
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,255,229
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,062
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,785
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,210,948
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,615,456
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,525,934
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,013,919
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,270,172
+9.2  The Godfather (1972)  [tt0068646]  votes=2,275,647
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,255,704
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,067
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,794
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,211,242
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,615,640
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,526,106
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,014,065
 9.0  Unpaarvayil (2025)  [tt15176374]  votes=10,064
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,255,946
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=41,479
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,579
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,326
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,406
-8.9  The Message (1976)  [tt0075143]  votes=12,267
-8.8  Inception (2010)  [tt1375666]  votes=2,894,229
-8.8  Fight Club (1999)  [tt0137523]  votes=2,688,263
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,556,618
-8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,486,504
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,256,290
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=41,547
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,580
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,332
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,416
+8.9  The Message (1976)  [tt0075143]  votes=12,270
+8.8  Inception (2010)  [tt1375666]  votes=2,894,617
+8.8  Fight Club (1999)  [tt0137523]  votes=2,688,724
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,556,967
+8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,486,810
 
 === Changes ===
-CHANGE  7.2 → 7.4 (+0.2)  Daayra  [tt32634611]
-CHANGE  8.6 → 8.7 (+0.1)  Solo Leveling: ReAwakening  [tt33428606]
-CHANGE  8.7 → 8.6 (-0.1)  Happy Days  [tt0765833]
-CHANGE  8.5 → 8.4 (-0.1)  Hanuman Ansh  [tt39390582]
-CHANGE  8.1 → 8.0 (-0.1)  Collective  [tt10706602]
-CHANGE  7.8 → 7.7 (-0.1)  Bride of Frankenstein  [tt0026138]
-CHANGE  7.5 → 7.4 (-0.1)  Lone Survivor  [tt1091191]
-CHANGE  7.5 → 7.4 (-0.1)  The Hunger Games: Sunrise on the Reaping  [tt32558705]
-CHANGE  7.2 → 7.3 (+0.1)  Blast  [tt37971394]
-CHANGE  7.1 → 7.2 (+0.1)  Shootout at Lokhandwala  [tt0811066]
-CHANGE  7.2 → 7.1 (-0.1)  Sense and Sensibility  [tt13609648]
-CHANGE  7.1 → 7.0 (-0.1)  Lore  [tt1996310]
-NEW     8.3  War and Peace (1965)  [tt0063794]
-NEW     7.5  Fjord (2026)  [tt35410859]
-NEW     7.5  Drishyam: The Conclusion (2026)  [tt27050858]
-NEW     7.2  The Chaos Class Is Fretting Over (1978)  [tt0289968]
+CHANGE  8.8 → 8.7 (-0.1)  C/o Kancharapalem  [tt7391996]
+CHANGE  8.4 → 8.3 (-0.1)  Hanuman Ansh  [tt39390582]
+CHANGE  8.2 → 8.3 (+0.1)  Gondhal  [tt38651971]
+CHANGE  7.8 → 7.9 (+0.1)  Oficina do Diabo  [tt28459771]
+CHANGE  8.0 → 7.9 (-0.1)  Uttar Da Puttar  [tt43215564]
+CHANGE  7.6 → 7.7 (+0.1)  Sergeant York  [tt0034167]
+CHANGE  7.3 → 7.4 (+0.1)  Gadar: Ek Prem Katha  [tt0284137]
+CHANGE  7.3 → 7.4 (+0.1)  Mr. Nobody Against Putin  [tt34965515]
+CHANGE  7.4 → 7.3 (-0.1)  Christmas in Connecticut  [tt0037595]
+CHANGE  7.3 → 7.2 (-0.1)  Blast  [tt37971394]
+NEW     8.4  Virumandi (2004)  [tt0364647]
+NEW     7.4  Still Life (2013)  [tt2395417]
