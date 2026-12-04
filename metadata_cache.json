@@ -55076,5 +55076,16 @@
     "boxoffice": "$9,481",
     "runtime": "92 min",
     "cached_at": "2026-12-02T11:52:06.974400+00:00"
+  },
+  "tt8055888": {
+    "rated": "N/A",
+    "genre": "Action, Comedy, Drama",
+    "director": "Vasan Bala",
+    "actors": "Abhimanyu Dasani, Radhika Madan, Mahesh Manjrekar",
+    "language": "Hindi",
+    "country": "India",
+    "boxoffice": "N/A",
+    "runtime": "134 min",
+    "cached_at": "2026-12-04T21:30:56.913542+00:00"
   }
 }
