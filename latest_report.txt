@@ -1,10 +1,10 @@
 IMDb High Score Monitor Report
-Date: 2026-12-12
+Date: 2026-12-13
 Filter: rating >= 7.0, votes >= 10000
 Total high-score movies: 4994
-New: 3
-Changed: 11
-Dropped: 1
+New: 0
+Changed: 0
+Dropped: 0
 
 === Top 20 Current High Score ===
 9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,273,057
@@ -27,20 +27,3 @@ Dropped: 1
 8.8  Fight Club (1999)  [tt0137523]  votes=2,691,383
 8.8  Forrest Gump (1994)  [tt0109830]  votes=2,558,966
 8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,488,579
-
-=== Changes ===
-CHANGE  9.0 → 8.9 (-0.1)  Unpaarvayil  [tt15176374]
-CHANGE  8.5 → 8.4 (-0.1)  Maatrubhumi: May War Rest in Peace  [tt27610832]
-CHANGE  8.2 → 8.1 (-0.1)  Gondhal  [tt38651971]
-CHANGE  7.7 → 7.8 (+0.1)  The Chaser  [tt1190539]
-CHANGE  7.9 → 7.8 (-0.1)  The Song of Sparrows  [tt0997246]
-CHANGE  7.8 → 7.7 (-0.1)  Son of the Bride  [tt0292542]
-CHANGE  7.7 → 7.6 (-0.1)  Sergeant York  [tt0034167]
-CHANGE  7.7 → 7.6 (-0.1)  Water  [tt0240200]
-CHANGE  7.6 → 7.5 (-0.1)  Uttar Da Puttar  [tt43215564]
-CHANGE  7.4 → 7.3 (-0.1)  Clayface  [tt34890576]
-CHANGE  7.2 → 7.1 (-0.1)  The Secret Agent  [tt27847051]
-NEW     8.4  NAZA (2026)  [tt44766123]
-NEW     7.8  Scene (2026)  [tt38192494]
-NEW     7.8  Young Hearts (2024)  [tt15245268]
-DROPPED 7.0  Baramulla  [tt29247040]
