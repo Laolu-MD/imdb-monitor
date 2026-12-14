@@ -1,29 +1,39 @@
 IMDb High Score Monitor Report
-Date: 2026-12-13
+Date: 2026-12-14
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 4994
-New: 0
-Changed: 0
+Total high-score movies: 4995
+New: 1
+Changed: 7
 Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,273,057
-9.2  The Godfather (1972)  [tt0068646]  votes=2,277,504
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,258,693
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,104
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,831
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,213,088
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,616,791
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,527,288
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,015,425
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,258,404
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=41,986
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,608
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,360
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,449
-8.9  The Message (1976)  [tt0075143]  votes=12,281
-8.9  Unpaarvayil (2025)  [tt15176374]  votes=10,069
-8.8  Inception (2010)  [tt1375666]  votes=2,897,290
-8.8  Fight Club (1999)  [tt0137523]  votes=2,691,383
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,558,966
-8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,488,579
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,273,350
+9.2  The Godfather (1972)  [tt0068646]  votes=2,277,686
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,258,967
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,105
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,836
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,213,282
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,616,898
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,527,389
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,015,562
+9.0  Unpaarvayil (2025)  [tt15176374]  votes=10,069
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,258,641
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,050
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,610
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,359
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,450
+8.9  The Message (1976)  [tt0075143]  votes=12,283
+8.8  Inception (2010)  [tt1375666]  votes=2,897,583
+8.8  Fight Club (1999)  [tt0137523]  votes=2,691,680
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,559,207
+8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,488,761
+
+=== Changes ===
+CHANGE  8.9 → 9.0 (+0.1)  Unpaarvayil  [tt15176374]
+CHANGE  8.6 → 8.7 (+0.1)  Solo Leveling: ReAwakening  [tt33428606]
+CHANGE  8.7 → 8.6 (-0.1)  You Can See Everything  [tt45368240]
+CHANGE  8.7 → 8.6 (-0.1)  O.M: Operation Mole  [tt34515768]
+CHANGE  8.4 → 8.3 (-0.1)  Maatrubhumi: May War Rest in Peace  [tt27610832]
+CHANGE  7.6 → 7.7 (+0.1)  Sergeant York  [tt0034167]
+CHANGE  7.0 → 7.1 (+0.1)  Lore  [tt1996310]
+NEW     7.2  Arco (2025)  [tt14883538]
