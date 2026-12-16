@@ -1,9 +1,9 @@
 IMDb High Score Monitor Report
-Date: 2026-12-15
+Date: 2026-12-16
 Filter: rating >= 7.0, votes >= 10000
 Total high-score movies: 4996
-New: 1
-Changed: 10
+New: 0
+Changed: 0
 Dropped: 0
 
 === Top 20 Current High Score ===
@@ -27,16 +27,3 @@ Dropped: 0
 8.8  Fight Club (1999)  [tt0137523]  votes=2,692,313
 8.8  Forrest Gump (1994)  [tt0109830]  votes=2,559,651
 8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,489,201
-
-=== Changes ===
-CHANGE  8.5 → 8.4 (-0.1)  Wildwood  [tt2056785]
-CHANGE  8.3 → 8.2 (-0.1)  Maatrubhumi: May War Rest in Peace  [tt27610832]
-CHANGE  7.8 → 7.7 (-0.1)  The Chaser  [tt1190539]
-CHANGE  7.6 → 7.5 (-0.1)  The Peanut Butter Falcon  [tt4364194]
-CHANGE  7.3 → 7.4 (+0.1)  Let the Bullets Fly  [tt1533117]
-CHANGE  7.5 → 7.4 (-0.1)  Uttar Da Puttar  [tt43215564]
-CHANGE  7.4 → 7.3 (-0.1)  Nobody  [tt7888964]
-CHANGE  7.4 → 7.3 (-0.1)  Man Bites Dog  [tt0103905]
-CHANGE  7.4 → 7.3 (-0.1)  Behzat Ç.: Ankara Is on Fire  [tt3283714]
-CHANGE  7.1 → 7.2 (+0.1)  The Ipcress File  [tt0059319]
-NEW     8.1  Hannah Gadsby: Nanette (2018)  [tt8465676]
