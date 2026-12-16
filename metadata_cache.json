@@ -55175,5 +55175,27 @@
     "boxoffice": "N/A",
     "runtime": "69 min",
     "cached_at": "2026-12-15T10:52:30.077272+00:00"
+  },
+  "tt0058642": {
+    "rated": "N/A",
+    "genre": "Drama, Romance",
+    "director": "Sergei Parajanov",
+    "actors": "Ivan Mikolaychuk, Larisa Kadochnikova, Tatyana Bestayeva",
+    "language": "Ukrainian",
+    "country": "Soviet Union",
+    "boxoffice": "N/A",
+    "runtime": "97 min",
+    "cached_at": "2026-12-16T21:48:21.529356+00:00"
+  },
+  "tt0066579": {
+    "rated": "R",
+    "genre": "Drama, Romance",
+    "director": "Ken Russell",
+    "actors": "Alan Bates, Oliver Reed, Glenda Jackson",
+    "language": "English, German",
+    "country": "United Kingdom, United States",
+    "boxoffice": "N/A",
+    "runtime": "131 min",
+    "cached_at": "2026-12-16T21:48:21.529356+00:00"
   }
 }
