@@ -1,38 +1,38 @@
 IMDb High Score Monitor Report
-Date: 2026-12-16
+Date: 2026-12-17
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 4998
-New: 2
-Changed: 5
+Total high-score movies: 4999
+New: 1
+Changed: 6
 Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,274,269
-9.2  The Godfather (1972)  [tt0068646]  votes=2,278,291
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,259,863
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,116
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,840
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,213,855
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,617,255
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,527,776
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,015,996
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,274,414
+9.2  The Godfather (1972)  [tt0068646]  votes=2,278,392
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,260,012
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,118
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,843
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,213,962
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,617,324
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,527,852
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,016,095
 9.0  Unpaarvayil (2025)  [tt15176374]  votes=10,069
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,259,316
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,211
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,618
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,364
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,456
-8.9  The Message (1976)  [tt0075143]  votes=12,286
-8.8  Inception (2010)  [tt1375666]  votes=2,898,381
-8.8  Fight Club (1999)  [tt0137523]  votes=2,692,565
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,559,837
-8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,489,352
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,259,533
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,260
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,619
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,365
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,460
+8.9  The Message (1976)  [tt0075143]  votes=12,287
+8.8  Inception (2010)  [tt1375666]  votes=2,898,511
+8.8  Fight Club (1999)  [tt0137523]  votes=2,692,838
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,560,039
+8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,489,546
 
 === Changes ===
-CHANGE  8.6 → 8.5 (-0.1)  O.M: Operation Mole  [tt34515768]
-CHANGE  8.1 → 8.0 (-0.1)  A Christmas Carol  [tt0044008]
-CHANGE  8.0 → 7.9 (-0.1)  Manjhi: The Mountain Man  [tt3449292]
-CHANGE  7.7 → 7.8 (+0.1)  The Chaser  [tt1190539]
-CHANGE  7.1 → 7.0 (-0.1)  Lore  [tt1996310]
-NEW     7.8  Shadows of Forgotten Ancestors (1965)  [tt0058642]
-NEW     7.1  Women in Love (1969)  [tt0066579]
+CHANGE  8.0 → 8.1 (+0.1)  A Christmas Carol  [tt0044008]
+CHANGE  8.2 → 8.1 (-0.1)  Maatrubhumi: May War Rest in Peace  [tt27610832]
+CHANGE  8.1 → 8.0 (-0.1)  White Heat  [tt0042041]
+CHANGE  7.9 → 8.0 (+0.1)  Manjhi: The Mountain Man  [tt3449292]
+CHANGE  8.0 → 7.9 (-0.1)  Sweet Smell of Success  [tt0051036]
+CHANGE  7.8 → 7.7 (-0.1)  The Chaser  [tt1190539]
+NEW     8.0  Dune: Part Three (2026)  [tt31378509]
