@@ -55219,5 +55219,16 @@
     "boxoffice": "N/A",
     "runtime": "165 min",
     "cached_at": "2026-12-18T18:11:22.873774+00:00"
+  },
+  "tt38973703": {
+    "rated": "N/A",
+    "genre": "Thriller",
+    "director": "Oriol Paulo",
+    "actors": "Josep Maria Alejandre, Mario Casas, Eduard Fernández",
+    "language": "Spanish",
+    "country": "Spain",
+    "boxoffice": "N/A",
+    "runtime": "N/A",
+    "cached_at": "2026-12-19T17:41:05.593048+00:00"
   }
 }
