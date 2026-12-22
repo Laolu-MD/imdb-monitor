@@ -1,44 +1,41 @@
 IMDb High Score Monitor Report
-Date: 2026-12-21
+Date: 2026-12-22
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 5001
+Total high-score movies: 5002
 New: 1
-Changed: 12
+Changed: 9
 Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,276,093
-9.2  The Godfather (1972)  [tt0068646]  votes=2,279,478
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,262,051
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,147
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,863
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,215,172
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,618,021
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,528,560
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,016,741
-9.0  Eetha (2026)  [tt38840418]  votes=10,122
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,260,737
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,498
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,631
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,376
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,474
-8.9  The Message (1976)  [tt0075143]  votes=12,295
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,276,543
+9.2  The Godfather (1972)  [tt0068646]  votes=2,279,750
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,262,568
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,150
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,869
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,215,479
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,618,212
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,528,766
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,016,926
+9.0  Eetha (2026)  [tt38840418]  votes=10,204
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,261,103
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,565
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,633
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,378
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,480
+8.9  The Message (1976)  [tt0075143]  votes=12,298
 8.9  Unpaarvayil (2025)  [tt15176374]  votes=10,071
-8.8  Inception (2010)  [tt1375666]  votes=2,900,168
-8.8  Fight Club (1999)  [tt0137523]  votes=2,694,320
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,561,151
+8.8  Inception (2010)  [tt1375666]  votes=2,900,622
+8.8  Fight Club (1999)  [tt0137523]  votes=2,694,746
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,561,477
 
 === Changes ===
-CHANGE  8.3 → 8.2 (-0.1)  O.M: Operation Mole  [tt34515768]
-CHANGE  7.9 → 8.0 (+0.1)  Sweet Smell of Success  [tt0051036]
-CHANGE  8.1 → 8.0 (-0.1)  A Christmas Carol  [tt0044008]
-CHANGE  8.1 → 8.0 (-0.1)  La bola negra  [tt35511966]
-CHANGE  8.1 → 8.0 (-0.1)  Maatrubhumi: May War Rest in Peace  [tt27610832]
-CHANGE  8.0 → 7.9 (-0.1)  12 Monkeys  [tt0114746]
-CHANGE  7.8 → 7.9 (+0.1)  Oficina do Diabo  [tt28459771]
-CHANGE  7.8 → 7.7 (-0.1)  Babette's Feast  [tt0092603]
-CHANGE  7.7 → 7.6 (-0.1)  Avatar Aang: The Last Airbender  [tt18259538]
-CHANGE  7.7 → 7.6 (-0.1)  Sergeant York  [tt0034167]
-CHANGE  7.3 → 7.2 (-0.1)  Barney's Version  [tt1423894]
-CHANGE  7.1 → 7.0 (-0.1)  3 Godfathers  [tt0040064]
-NEW     9.0  Eetha (2026)  [tt38840418]
+CHANGE  8.4 → 8.3 (-0.1)  NAZA  [tt44766123]
+CHANGE  8.2 → 8.1 (-0.1)  I Play Rocky  [tt11995650]
+CHANGE  8.2 → 8.1 (-0.1)  O.M: Operation Mole  [tt34515768]
+CHANGE  8.0 → 7.9 (-0.1)  Sweet Smell of Success  [tt0051036]
+CHANGE  7.9 → 7.8 (-0.1)  Dune: Part Three  [tt31378509]
+CHANGE  7.9 → 7.8 (-0.1)  Oficina do Diabo  [tt28459771]
+CHANGE  7.6 → 7.7 (+0.1)  Sergeant York  [tt0034167]
+CHANGE  7.7 → 7.6 (-0.1)  Goldfinger  [tt0058150]
+CHANGE  7.4 → 7.3 (-0.1)  The Invite  [tt14173636]
+NEW     7.5  Ray Gunn (2026)  [tt18270542]
