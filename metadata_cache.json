@@ -55252,5 +55252,38 @@
     "boxoffice": "N/A",
     "runtime": "119 min",
     "cached_at": "2026-12-22T19:56:41.890166+00:00"
+  },
+  "tt11459366": {
+    "rated": "R",
+    "genre": "Documentary, Biography, Drama",
+    "director": "R.J. Cutler",
+    "actors": "Billie Eilish, Finneas O&apos;Connell, Maggie Baird",
+    "language": "English",
+    "country": "United States, Ukraine, United Kingdom, Australia, Spain",
+    "boxoffice": "N/A",
+    "runtime": "140 min",
+    "cached_at": "2026-12-23T19:37:56.085676+00:00"
+  },
+  "tt37803364": {
+    "rated": "R",
+    "genre": "Drama, Romance",
+    "director": "Lee Chang-dong",
+    "actors": "Jeon Do-yeon, Sul Kyung-gu, Zo In-sung",
+    "language": "Korean",
+    "country": "South Korea, United States",
+    "boxoffice": "N/A",
+    "runtime": "164 min",
+    "cached_at": "2026-12-23T19:37:56.085676+00:00"
+  },
+  "tt0107209": {
+    "rated": "PG-13",
+    "genre": "Drama, Fantasy, Romance",
+    "director": "Wim Wenders",
+    "actors": "Otto Sander, Bruno Ganz, Peter Falk",
+    "language": "German, French, English, Italian, Russian",
+    "country": "Germany",
+    "boxoffice": "$810,455",
+    "runtime": "140 min",
+    "cached_at": "2026-12-23T19:37:56.085676+00:00"
   }
 }
