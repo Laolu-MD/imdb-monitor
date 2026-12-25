@@ -1,36 +1,40 @@
 IMDb High Score Monitor Report
-Date: 2026-12-24
+Date: 2026-12-25
 Filter: rating >= 7.0, votes >= 10000
 Total high-score movies: 5006
 New: 1
-Changed: 4
-Dropped: 0
+Changed: 7
+Dropped: 1
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,277,099
-9.2  The Godfather (1972)  [tt0068646]  votes=2,280,105
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,263,241
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,157
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,873
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,215,852
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,618,431
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,528,981
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,017,191
-9.0  Eetha (2026)  [tt38840418]  votes=10,270
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,261,553
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,661
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,637
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,382
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,485
-8.9  The Message (1976)  [tt0075143]  votes=12,301
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,277,698
+9.2  The Godfather (1972)  [tt0068646]  votes=2,280,340
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,263,722
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,161
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,875
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,215,919
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,618,461
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,529,016
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,017,352
+9.0  Eetha (2026)  [tt38840418]  votes=10,343
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,261,877
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,679
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,636
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,386
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,490
+8.9  The Message (1976)  [tt0075143]  votes=12,303
 8.9  Unpaarvayil (2025)  [tt15176374]  votes=10,071
-8.8  Inception (2010)  [tt1375666]  votes=2,901,174
-8.8  Fight Club (1999)  [tt0137523]  votes=2,695,258
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,561,842
+8.8  Inception (2010)  [tt1375666]  votes=2,901,770
+8.8  Fight Club (1999)  [tt0137523]  votes=2,695,595
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,562,291
 
 === Changes ===
-CHANGE  7.9 → 8.0 (+0.1)  Sweet Smell of Success  [tt0051036]
-CHANGE  7.8 → 7.9 (+0.1)  The Song of Sparrows  [tt0997246]
-CHANGE  7.8 → 7.7 (-0.1)  Scene  [tt38192494]
-CHANGE  7.0 → 7.1 (+0.1)  The Visitors  [tt0108500]
-NEW     7.0  The Only Living Pickpocket in New York (2026)  [tt36482679]
+CHANGE  8.1 → 8.0 (-0.1)  Gondhal  [tt38651971]
+CHANGE  8.0 → 7.9 (-0.1)  Sweet Smell of Success  [tt0051036]
+CHANGE  8.0 → 7.9 (-0.1)  O.M: Operation Mole  [tt34515768]
+CHANGE  7.9 → 7.8 (-0.1)  Oficina do Diabo  [tt28459771]
+CHANGE  7.6 → 7.5 (-0.1)  Romeo and Juliet  [tt0063518]
+CHANGE  7.4 → 7.3 (-0.1)  Forgotten Island  [tt36583977]
+CHANGE  7.2 → 7.1 (-0.1)  Avatar: Fire and Ash  [tt1757678]
+NEW     7.5  The Further Mis-Adventures of Cliff Booth (2026)  [tt36408401]
+DROPPED 7.0  Ant-Man and the Wasp  [tt5095030]

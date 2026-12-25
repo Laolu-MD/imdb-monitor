@@ -55296,5 +55296,16 @@
     "boxoffice": "N/A",
     "runtime": "88 min",
     "cached_at": "2026-12-24T19:34:37.547359+00:00"
+  },
+  "tt36408401": {
+    "rated": "R",
+    "genre": "Action, Comedy, Crime",
+    "director": "David Fincher",
+    "actors": "Brad Pitt, Elizabeth Debicki, Scott Caan",
+    "language": "English",
+    "country": "United States",
+    "boxoffice": "$7,040,977",
+    "runtime": "143 min",
+    "cached_at": "2026-12-25T19:22:03.384709+00:00"
   }
 }
