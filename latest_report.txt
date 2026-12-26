@@ -1,40 +1,44 @@
 IMDb High Score Monitor Report
-Date: 2026-12-25
+Date: 2026-12-26
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 5006
-New: 1
-Changed: 7
-Dropped: 1
+Total high-score movies: 5008
+New: 2
+Changed: 11
+Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,277,698
-9.2  The Godfather (1972)  [tt0068646]  votes=2,280,340
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,263,722
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,161
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,875
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,215,919
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,618,461
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,529,016
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,017,352
-9.0  Eetha (2026)  [tt38840418]  votes=10,343
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,261,877
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,679
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,636
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,386
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,490
-8.9  The Message (1976)  [tt0075143]  votes=12,303
-8.9  Unpaarvayil (2025)  [tt15176374]  votes=10,071
-8.8  Inception (2010)  [tt1375666]  votes=2,901,770
-8.8  Fight Club (1999)  [tt0137523]  votes=2,695,595
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,562,291
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,278,123
+9.2  The Godfather (1972)  [tt0068646]  votes=2,280,773
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,264,372
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,163
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,879
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,216,566
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,618,821
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,529,413
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,017,619
+9.0  Eetha (2026)  [tt38840418]  votes=10,419
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,262,437
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=42,834
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,649
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,391
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,497
+8.9  The Message (1976)  [tt0075143]  votes=12,310
+8.9  Unpaarvayil (2025)  [tt15176374]  votes=10,075
+8.8  Inception (2010)  [tt1375666]  votes=2,902,152
+8.8  Fight Club (1999)  [tt0137523]  votes=2,696,231
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,562,560
 
 === Changes ===
-CHANGE  8.1 → 8.0 (-0.1)  Gondhal  [tt38651971]
-CHANGE  8.0 → 7.9 (-0.1)  Sweet Smell of Success  [tt0051036]
-CHANGE  8.0 → 7.9 (-0.1)  O.M: Operation Mole  [tt34515768]
-CHANGE  7.9 → 7.8 (-0.1)  Oficina do Diabo  [tt28459771]
-CHANGE  7.6 → 7.5 (-0.1)  Romeo and Juliet  [tt0063518]
-CHANGE  7.4 → 7.3 (-0.1)  Forgotten Island  [tt36583977]
-CHANGE  7.2 → 7.1 (-0.1)  Avatar: Fire and Ash  [tt1757678]
-NEW     7.5  The Further Mis-Adventures of Cliff Booth (2026)  [tt36408401]
-DROPPED 7.0  Ant-Man and the Wasp  [tt5095030]
+CHANGE  8.5 → 8.4 (-0.1)  Baththa  [tt44090278]
+CHANGE  8.0 → 8.1 (+0.1)  White Heat  [tt0042041]
+CHANGE  8.1 → 8.0 (-0.1)  Ramayana  [tt27988879]
+CHANGE  7.9 → 8.0 (+0.1)  Manjhi: The Mountain Man  [tt3449292]
+CHANGE  8.1 → 8.0 (-0.1)  Hanuman Ansh  [tt39390582]
+CHANGE  8.0 → 7.9 (-0.1)  Maatrubhumi: May War Rest in Peace  [tt27610832]
+CHANGE  7.7 → 7.8 (+0.1)  Babette's Feast  [tt0092603]
+CHANGE  7.5 → 7.4 (-0.1)  The Further Mis-Adventures of Cliff Booth  [tt36408401]
+CHANGE  7.3 → 7.2 (-0.1)  Daayra  [tt32634611]
+CHANGE  7.2 → 7.1 (-0.1)  The Ipcress File  [tt0059319]
+CHANGE  7.0 → 7.1 (+0.1)  3 Godfathers  [tt0040064]
+NEW     8.2  Napoleon (1927)  [tt0018192]
+NEW     8.0  Club Kid (2026)  [tt38058097]

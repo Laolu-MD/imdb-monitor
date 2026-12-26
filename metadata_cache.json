@@ -55307,5 +55307,27 @@
     "boxoffice": "$7,040,977",
     "runtime": "143 min",
     "cached_at": "2026-12-25T19:22:03.384709+00:00"
+  },
+  "tt0018192": {
+    "rated": "N/A",
+    "genre": "Biography, Drama, History",
+    "director": "Abel Gance",
+    "actors": "Albert Dieudonné, Nicolas Roudenko, Edmond Van Daële",
+    "language": "N/A",
+    "country": "France",
+    "boxoffice": "N/A",
+    "runtime": "330 min",
+    "cached_at": "2026-12-26T18:10:53.409805+00:00"
+  },
+  "tt38058097": {
+    "rated": "R",
+    "genre": "Comedy, Drama",
+    "director": "Jordan Firstman",
+    "actors": "Jordan Firstman, Cara Delevingne, Kirby Howell-Baptiste",
+    "language": "English",
+    "country": "United States",
+    "boxoffice": "N/A",
+    "runtime": "122 min",
+    "cached_at": "2026-12-26T18:10:53.409805+00:00"
   }
 }
