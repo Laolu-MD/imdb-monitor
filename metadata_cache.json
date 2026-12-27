@@ -55329,5 +55329,27 @@
     "boxoffice": "N/A",
     "runtime": "122 min",
     "cached_at": "2026-12-26T18:10:53.409805+00:00"
+  },
+  "tt28228084": {
+    "rated": "N/A",
+    "genre": "Action, Romance, Thriller",
+    "director": "Siddharth Anand",
+    "actors": "Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan",
+    "language": "Hindi",
+    "country": "India",
+    "boxoffice": "N/A",
+    "runtime": "N/A",
+    "cached_at": "2026-12-27T18:30:18.393155+00:00"
+  },
+  "tt0104431": {
+    "rated": "PG",
+    "genre": "Adventure, Comedy, Crime",
+    "director": "Chris Columbus",
+    "actors": "Macaulay Culkin, Joe Pesci, Daniel Stern",
+    "language": "English, French, Spanish, Latin",
+    "country": "United States",
+    "boxoffice": "$173,585,516",
+    "runtime": "120 min",
+    "cached_at": "2026-12-27T18:30:18.393155+00:00"
   }
 }
