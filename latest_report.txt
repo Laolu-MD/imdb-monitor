@@ -1,38 +1,50 @@
 IMDb High Score Monitor Report
-Date: 2026-12-29
+Date: 2026-12-30
 Filter: rating >= 7.0, votes >= 10000
-Total high-score movies: 5010
+Total high-score movies: 5004
 New: 0
-Changed: 7
-Dropped: 0
+Changed: 13
+Dropped: 6
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,279,842
-9.2  The Godfather (1972)  [tt0068646]  votes=2,281,839
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,266,262
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,178
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,892
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,217,831
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,619,459
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,530,096
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,018,255
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,263,967
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=43,084
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,659
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,404
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,505
-8.9  The Message (1976)  [tt0075143]  votes=12,317
-8.9  Eetha (2026)  [tt38840418]  votes=10,607
-8.9  Unpaarvayil (2025)  [tt15176374]  votes=10,075
-8.8  Inception (2010)  [tt1375666]  votes=2,903,794
-8.8  Fight Club (1999)  [tt0137523]  votes=2,697,879
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,563,725
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,280,324
+9.2  The Godfather (1972)  [tt0068646]  votes=2,282,136
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,266,788
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,186
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,897
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,218,202
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,619,630
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,530,309
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,018,577
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,264,408
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=43,174
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,661
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,408
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,507
+8.9  The Message (1976)  [tt0075143]  votes=12,320
+8.8  Inception (2010)  [tt1375666]  votes=2,904,233
+8.8  Fight Club (1999)  [tt0137523]  votes=2,698,358
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,564,082
+8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,492,973
+8.8  The Lord of the Rings: The Two Towers (2002)  [tt0167261]  votes=2,006,720
 
 === Changes ===
-CHANGE  8.6 → 8.5 (-0.1)  Star Wars: Episode IV - A New Hope  [tt0076759]
-CHANGE  8.0 → 7.9 (-0.1)  Club Kid  [tt38058097]
-CHANGE  7.5 → 7.4 (-0.1)  Digger  [tt31450459]
-CHANGE  7.5 → 7.4 (-0.1)  King  [tt28228084]
-CHANGE  7.4 → 7.3 (-0.1)  The Further Mis-Adventures of Cliff Booth  [tt36408401]
-CHANGE  7.4 → 7.3 (-0.1)  The American Friend  [tt0075675]
-CHANGE  7.1 → 7.2 (+0.1)  Brubaker  [tt0080474]
+CHANGE  7.7 → 8.7 (+1.0)  Jockey  [tt39122441]
+CHANGE  8.9 → 8.4 (-0.5)  Unpaarvayil  [tt15176374]
+CHANGE  7.8 → 7.4 (-0.4)  O.M: Operation Mole  [tt34515768]
+CHANGE  8.9 → 8.6 (-0.3)  Eetha  [tt38840418]
+CHANGE  7.8 → 7.6 (-0.2)  Rekhachithram  [tt32284154]
+CHANGE  7.8 → 7.9 (+0.1)  Oficina do Diabo  [tt28459771]
+CHANGE  7.9 → 7.8 (-0.1)  Mandaadi  [tt36596965]
+CHANGE  7.9 → 7.8 (-0.1)  The Song of Sparrows  [tt0997246]
+CHANGE  7.8 → 7.7 (-0.1)  Dune: Part Three  [tt31378509]
+CHANGE  7.8 → 7.7 (-0.1)  DC  [tt37501035]
+CHANGE  7.6 → 7.5 (-0.1)  Jailer 2  [tt33318732]
+CHANGE  7.5 → 7.4 (-0.1)  Viduthalai Part 2  [tt25434834]
+CHANGE  7.4 → 7.3 (-0.1)  The Hunger Games: Sunrise on the Reaping  [tt32558705]
+DROPPED 7.0  Identity  [tt27436132]
+DROPPED 7.2  Daayra  [tt32634611]
+DROPPED 7.8  Maatrubhumi: May War Rest in Peace  [tt27610832]
+DROPPED 7.4  King  [tt28228084]
+DROPPED 7.1  Viswasam  [tt7725626]
+DROPPED 7.1  Captain Miller  [tt22170036]
