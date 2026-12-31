@@ -1,50 +1,40 @@
 IMDb High Score Monitor Report
-Date: 2026-12-30
+Date: 2026-12-31
 Filter: rating >= 7.0, votes >= 10000
 Total high-score movies: 5004
 New: 0
-Changed: 13
-Dropped: 6
+Changed: 9
+Dropped: 0
 
 === Top 20 Current High Score ===
-9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,280,324
-9.2  The Godfather (1972)  [tt0068646]  votes=2,282,136
-9.1  The Dark Knight (2008)  [tt0468569]  votes=3,266,788
-9.1  The Chaos Class (1975)  [tt0252487]  votes=47,186
-9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,897
-9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,218,202
-9.0  Schindler's List (1993)  [tt0108052]  votes=1,619,630
-9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,530,309
-9.0  12 Angry Men (1957)  [tt0050083]  votes=1,018,577
-8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,264,408
-8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=43,174
-8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,661
-8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,408
-8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,507
-8.9  The Message (1976)  [tt0075143]  votes=12,320
-8.8  Inception (2010)  [tt1375666]  votes=2,904,233
-8.8  Fight Club (1999)  [tt0137523]  votes=2,698,358
-8.8  Forrest Gump (1994)  [tt0109830]  votes=2,564,082
-8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,492,973
-8.8  The Lord of the Rings: The Two Towers (2002)  [tt0167261]  votes=2,006,720
+9.3  The Shawshank Redemption (1994)  [tt0111161]  votes=3,280,554
+9.2  The Godfather (1972)  [tt0068646]  votes=2,282,436
+9.1  The Dark Knight (2008)  [tt0468569]  votes=3,267,043
+9.1  The Chaos Class (1975)  [tt0252487]  votes=47,188
+9.1  Ramayana: The Legend of Prince Rama (1993)  [tt0259534]  votes=18,901
+9.0  The Lord of the Rings: The Return of the King (2003)  [tt0167260]  votes=2,218,372
+9.0  Schindler's List (1993)  [tt0108052]  votes=1,619,803
+9.0  The Godfather Part II (1974)  [tt0071562]  votes=1,530,430
+9.0  12 Angry Men (1957)  [tt0050083]  votes=1,018,711
+8.9  The Lord of the Rings: The Fellowship of the Ring (2001)  [tt0120737]  votes=2,264,791
+8.9  Attack on Titan: The Last Attack (2024)  [tt33175825]  votes=43,276
+8.9  David Attenborough: A Life on Our Planet (2020)  [tt11989890]  votes=36,665
+8.9  O.J.: Made in America (2016)  [tt5275892]  votes=24,409
+8.9  BLEACH: Thousand-Year Blood War - The Calamity (2026)  [tt43383343]  votes=18,509
+8.9  The Message (1976)  [tt0075143]  votes=12,321
+8.8  Inception (2010)  [tt1375666]  votes=2,904,442
+8.8  Fight Club (1999)  [tt0137523]  votes=2,698,794
+8.8  Forrest Gump (1994)  [tt0109830]  votes=2,564,437
+8.8  Pulp Fiction (1994)  [tt0110912]  votes=2,493,271
+8.8  The Lord of the Rings: The Two Towers (2002)  [tt0167261]  votes=2,006,899
 
 === Changes ===
-CHANGE  7.7 → 8.7 (+1.0)  Jockey  [tt39122441]
-CHANGE  8.9 → 8.4 (-0.5)  Unpaarvayil  [tt15176374]
-CHANGE  7.8 → 7.4 (-0.4)  O.M: Operation Mole  [tt34515768]
-CHANGE  8.9 → 8.6 (-0.3)  Eetha  [tt38840418]
-CHANGE  7.8 → 7.6 (-0.2)  Rekhachithram  [tt32284154]
-CHANGE  7.8 → 7.9 (+0.1)  Oficina do Diabo  [tt28459771]
-CHANGE  7.9 → 7.8 (-0.1)  Mandaadi  [tt36596965]
-CHANGE  7.9 → 7.8 (-0.1)  The Song of Sparrows  [tt0997246]
-CHANGE  7.8 → 7.7 (-0.1)  Dune: Part Three  [tt31378509]
-CHANGE  7.8 → 7.7 (-0.1)  DC  [tt37501035]
-CHANGE  7.6 → 7.5 (-0.1)  Jailer 2  [tt33318732]
-CHANGE  7.5 → 7.4 (-0.1)  Viduthalai Part 2  [tt25434834]
-CHANGE  7.4 → 7.3 (-0.1)  The Hunger Games: Sunrise on the Reaping  [tt32558705]
-DROPPED 7.0  Identity  [tt27436132]
-DROPPED 7.2  Daayra  [tt32634611]
-DROPPED 7.8  Maatrubhumi: May War Rest in Peace  [tt27610832]
-DROPPED 7.4  King  [tt28228084]
-DROPPED 7.1  Viswasam  [tt7725626]
-DROPPED 7.1  Captain Miller  [tt22170036]
+CHANGE  8.6 → 8.1 (-0.5)  Eetha  [tt38840418]
+CHANGE  8.6 → 8.7 (+0.1)  Solo Leveling: ReAwakening  [tt33428606]
+CHANGE  8.4 → 8.3 (-0.1)  Amadeus  [tt0086879]
+CHANGE  7.7 → 7.6 (-0.1)  DC  [tt37501035]
+CHANGE  7.6 → 7.5 (-0.1)  Dazed and Confused  [tt0106677]
+CHANGE  7.5 → 7.4 (-0.1)  Jailer 2  [tt33318732]
+CHANGE  7.2 → 7.3 (+0.1)  Barney's Version  [tt1423894]
+CHANGE  7.1 → 7.2 (+0.1)  The Ipcress File  [tt0059319]
+CHANGE  7.3 → 7.2 (-0.1)  The Front Page  [tt0071524]
