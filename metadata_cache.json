@@ -55351,5 +55351,38 @@
     "boxoffice": "$173,585,516",
     "runtime": "120 min",
     "cached_at": "2026-12-27T18:30:18.393155+00:00"
+  },
+  "tt35514120": {
+    "rated": "R",
+    "genre": "Horror, Thriller",
+    "director": "Robert Eggers",
+    "actors": "Aaron Taylor-Johnson, Jenneth Ridley Young, Vidal Arzoni",
+    "language": "English, Middle English",
+    "country": "United Kingdom, United States",
+    "boxoffice": "$20,051,890",
+    "runtime": "120 min",
+    "cached_at": "2027-01-01T20:54:43.007617+00:00"
+  },
+  "tt37304295": {
+    "rated": "N/A",
+    "genre": "Biography, Drama, History",
+    "director": "Pawel Pawlikowski",
+    "actors": "Sandra Hüller, Hanns Zischler, August Diehl",
+    "language": "German, French, English, Russian",
+    "country": "Poland, Germany, Italy, France",
+    "boxoffice": "N/A",
+    "runtime": "82 min",
+    "cached_at": "2027-01-01T20:54:43.007617+00:00"
+  },
+  "tt0058390": {
+    "rated": "Approved",
+    "genre": "Crime, Drama",
+    "director": "Samuel Fuller",
+    "actors": "Constance Towers, Anthony Eisley, Michael Dante",
+    "language": "English",
+    "country": "United States",
+    "boxoffice": "N/A",
+    "runtime": "90 min",
+    "cached_at": "2027-01-01T20:54:43.007617+00:00"
   }
 }
